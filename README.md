@@ -1,15 +1,15 @@
-# 가계부Pro 공식 배포 (설치 파일 전용)
+# 가계부Pro 공식 다운로드 (v1.4.0)
 
-Windows PC(.exe), 아이폰(iOS .ipa), 갤럭시(Android .apk)용 **가계부Pro** 최신 설치 파일만 배포하는 공개 페이지입니다.
-(소스 코드는 비공개 저장소에서 관리되며, 이 저장소에는 설치 파일만 게시됩니다.)
+개인 가계부 · 사업자 모드 · 실시간 스마트폰-PC 동기화 앱 설치 파일 저장소입니다.
 
-## 다운로드
-오른쪽 **Releases** (또는 [최신 릴리즈 바로가기](https://github.com/rivereast99-pixel/my-ledger-releases/releases/latest))에서 기기에 맞는 설치 파일을 받아 실행하세요.
+## 최신 버전 다운로드 ([Releases v1.4.0](https://github.com/rivereast99-pixel/my-ledger-releases/releases/latest))
 
-- **Windows PC (64-bit)**: `MyLedgerPro.exe` (설치 과정 없이 다운로드 후 바로 실행 · 실시간 동기화 · 로컬 폴더 자동 백업 · 사업자 모드)
-- **아이폰 (iOS 17 이상 / iOS 26 리퀴드 글래스 지원)**: `MyLedgerPro.ipa` (AltStore / Sideloadly 설치)
-- **갤럭시 · 안드로이드 (Android 9 이상)**: `MyLedgerPro.apk` (다운로드 후 바로 설치)
+| 플랫폼 | 설치 파일 | 주요 내용 |
+|---|---|---|
+| Windows PC (64-bit) | MyLedgerPro-Setup-1.4.0.exe | 설치 경로 선택 · 바탕화면/시작메뉴/작업표시줄 옵션 · 샌드박스 보안 강화 |
+| 갤럭시 / Android | MyLedgerPro.apk | v2.8.0 · 결제 알림 네이티브 자동 인식(ON/OFF) · v1/v2/v3 정식 서명 |
+| 아이폰 / iOS | MyLedgerPro.ipa | Liquid Glass 탭 · Apple Pay/승인 문자 단축어 30초 연동 마법사 |
+| 무결성 검증 | SHA256SUMS.txt | 모든 설치 파일의 SHA-256 체크섬 |
 
-## 개인 데이터 분리 및 실시간 연동 안내
-- 기기마다 고유한 독립 공간(개인 동기화 코드)이 자동 생성되어 **사용자끼리 가계부 내역이 절대 공유되지 않습니다.**
-- 스마트폰과 PC 간 실시간 연동은 `설정 > 계정 및 동기화 > 내 개인 동기화 코드`를 한 번만 입력하면 자동 유지됩니다.
+## 웹 버전
+- https://my-ledger-pro-ruddy.vercel.app
