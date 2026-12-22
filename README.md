@@ -1,14 +1,15 @@
 # 가계부Pro 공식 배포 (설치 파일 전용)
 
-아이폰(iOS) 및 갤럭시(Android)용 **가계부Pro** 최신 설치 파일을 받을 수 있는 페이지입니다.
-(소스 코드는 비공개로 관리되며, 이 저장소에는 설치 파일만 게시됩니다.)
+Windows PC(.exe), 아이폰(iOS .ipa), 갤럭시(Android .apk)용 **가계부Pro** 최신 설치 파일만 배포하는 공개 페이지입니다.
+(소스 코드는 비공개 저장소에서 관리되며, 이 저장소에는 설치 파일만 게시됩니다.)
 
 ## 다운로드
-오른쪽 **Releases** (또는 [최신 릴리즈 바로가기](https://github.com/rivereast99-pixel/my-ledger-releases/releases/latest))에서 기기에 맞는 파일을 받아 설치하세요.
+오른쪽 **Releases** (또는 [최신 릴리즈 바로가기](https://github.com/rivereast99-pixel/my-ledger-releases/releases/latest))에서 기기에 맞는 설치 파일을 받아 실행하세요.
 
-- **아이폰 (iOS 17 이상 / iOS 26 리퀴드 글래스 지원)**: MyLedgerPro.ipa (AltStore / Sideloadly 설치)
-- **갤럭시 · 안드로이드 (Android 9 이상)**: MyLedgerPro.apk (다운로드 후 바로 설치)
+- **Windows PC (64-bit)**: `MyLedgerPro.exe` (설치 과정 없이 다운로드 후 바로 실행 · 실시간 동기화 · 로컬 폴더 자동 백업 · 사업자 모드)
+- **아이폰 (iOS 17 이상 / iOS 26 리퀴드 글래스 지원)**: `MyLedgerPro.ipa` (AltStore / Sideloadly 설치)
+- **갤럭시 · 안드로이드 (Android 9 이상)**: `MyLedgerPro.apk` (다운로드 후 바로 설치)
 
-## 개인 데이터 분리 안내
-- 각 기기마다 고유한 독립 공간(개인 동기화 코드)이 자동 생성되어 **사용자끼리 가계부 내역이 절대 공유되지 않습니다.**
-- 기기 변경 또는 재설치 시 설정 > 데이터 · 백업 · 동기화 > 개인 동기화 코드를 입력하면 기존 내역을 즉시 복원할 수 있습니다.
+## 개인 데이터 분리 및 실시간 연동 안내
+- 기기마다 고유한 독립 공간(개인 동기화 코드)이 자동 생성되어 **사용자끼리 가계부 내역이 절대 공유되지 않습니다.**
+- 스마트폰과 PC 간 실시간 연동은 `설정 > 계정 및 동기화 > 내 개인 동기화 코드`를 한 번만 입력하면 자동 유지됩니다.
