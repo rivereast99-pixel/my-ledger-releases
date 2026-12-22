@@ -11,5 +11,5 @@
 | 갤럭시 / Android | v1.5.0 | `MyLedgerPro.apk` | 결제 알림 네이티브 자동 인식(ON/OFF) · 서버 기존 카테고리 자동 학습 연동 · FLAG_SECURE 보안 |
 | 무결성 검증 | v1.7.0 | `SHA256SUMS.txt` | 모든 설치 파일의 SHA-256 체크섬 |
 
-## 웹 버전 (v1.7.0)
+## 웹 버전 (v1.7.1)
 - https://my-ledger-pro-ruddy.vercel.app
