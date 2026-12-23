@@ -8,7 +8,7 @@
 | 플랫폼 | 최신 버전 | 설치 파일 |
 | --- | --- | --- |
 | Windows PC | `v1.7.4` | `MyLedgerPro-Setup-1.7.4.exe` |
-| iPhone (iOS) | `v1.7.2` | `MyLedgerPro.ipa` |
+| iPhone (iOS) | `v1.7.3` | `MyLedgerPro.ipa` |
 | Galaxy (Android) | `v1.5.1` | `MyLedgerPro.apk` |
 | 무결성 체크섬 | - | `SHA256SUMS.txt` |
 
