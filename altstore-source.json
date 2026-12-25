@@ -33,13 +33,13 @@
       },
       "versions": [
         {
-          "version": "1.7.9",
-          "buildVersion": "19",
-          "date": "2026-12-25T14:00:00+09:00",
-          "localizedDescription": "오프라인·데이터 차단 시 즉시 실행 지원(NWPathMonitor + 48MB URLCache 자동 폴백), 전 국내 은행·체크카드·커스텀 자산 자동 매칭, 목적지 은행 오기록 차단 및 이체 자동 병합 개선",
-          "downloadURL": "https://github.com/rivereast99-pixel/my-ledger-releases/releases/download/v1.7.7/MyLedgerPro.ipa",
-          "size": 1178695,
-          "sha256": "3334fda71ec282301dd8d3c254ea1200c8b45e365d2fb9501cf4b3afbe97de58",
+          "version": "1.7.10",
+          "buildVersion": "20",
+          "date": "2026-12-25T16:10:00+09:00",
+          "localizedDescription": "전 플랫폼 코드 점검·안정화: 네이티브 버전 브리지 주입, 오프라인 복귀 재로드 보강, AltStore/SideStore 링크 스킴 허용, 결제 자동 기록 복귀·잠금 해제·홈 탭 즉시 동기화 및 삭제된 자산 수정 보호",
+          "downloadURL": "https://github.com/rivereast99-pixel/my-ledger-releases/releases/download/v1.7.8/MyLedgerPro.ipa",
+          "size": 1179585,
+          "sha256": "3d0b11f96ee7fea02d11e71c669c5e2436311fc3ac03b1789723066bfc50805a",
           "minOSVersion": "17.0"
         }
       ]
@@ -47,10 +47,10 @@
   ],
   "news": [
     {
-      "title": "가계부Pro iOS v1.7.9 출시",
-      "identifier": "news-ios-1.7.9",
-      "caption": "오프라인 즉시 실행 및 전 은행·체크카드·커스텀 자산 자동 기록 지원",
-      "date": "2026-12-25T14:00:00+09:00",
+      "title": "가계부Pro iOS v1.7.10 출시",
+      "identifier": "news-ios-1.7.10",
+      "caption": "전 플랫폼 안정화, 오프라인 복귀 보강 및 실시간 자동 기록 동기화 강화",
+      "date": "2026-12-25T16:10:00+09:00",
       "tintColor": "#007AFF",
       "appID": "com.myledger.pro",
       "notify": false
