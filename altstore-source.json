@@ -1,0 +1,59 @@
+{
+  "name": "가계부Pro 공식 업데이트 소스",
+  "subtitle": "가계부Pro iOS 네이티브(Liquid Glass) 원터치 업데이트",
+  "description": "가계부Pro 최신 IPA를 AltStore 또는 SideStore에서 직접 업데이트할 수 있는 공식 소스입니다.",
+  "identifier": "com.myledger.pro.source",
+  "iconURL": "https://my-ledger-pro-ruddy.vercel.app/icon-512.png",
+  "website": "https://github.com/rivereast99-pixel/my-ledger-releases",
+  "tintColor": "#007AFF",
+  "featuredApps": [
+    "com.myledger.pro"
+  ],
+  "apps": [
+    {
+      "name": "가계부Pro",
+      "bundleIdentifier": "com.myledger.pro",
+      "developerName": "rivereast99",
+      "subtitle": "iOS 26 Liquid Glass 개인·사업자 가계부",
+      "localizedDescription": "실시간 클라우드 동기화, 위젯, 단축어 카드·이체 자동 기록, AI 소비 분석 및 오프라인 실행을 지원하는 iOS 26 네이티브 Liquid Glass 가계부 앱입니다.",
+      "iconURL": "https://my-ledger-pro-ruddy.vercel.app/icon-512.png",
+      "tintColor": "#007AFF",
+      "category": "finance",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSFaceIDUsageDescription": "가계부 잠금 해제 및 비밀번호 초기화 본인 인증을 위해 Face ID를 사용합니다.",
+          "NSCameraUsageDescription": "영수증 사진 및 결제 내역 촬영을 위해 카메라 권한이 필요합니다.",
+          "NSPhotoLibraryUsageDescription": "영수증 및 은행 잔액 캡처를 불러오기 위해 사진 보관함 권한이 필요합니다.",
+          "NSPhotoLibraryAddUsageDescription": "백업 및 영수증 이미지 저장을 위해 사진 보관함 권한이 필요합니다."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.7.9",
+          "buildVersion": "19",
+          "date": "2026-12-25T14:00:00+09:00",
+          "localizedDescription": "오프라인·데이터 차단 시 즉시 실행 지원(NWPathMonitor + 48MB URLCache 자동 폴백), 전 국내 은행·체크카드·커스텀 자산 자동 매칭, 목적지 은행 오기록 차단 및 이체 자동 병합 개선",
+          "downloadURL": "https://github.com/rivereast99-pixel/my-ledger-releases/releases/download/v1.7.7/MyLedgerPro.ipa",
+          "size": 1178695,
+          "sha256": "3334fda71ec282301dd8d3c254ea1200c8b45e365d2fb9501cf4b3afbe97de58",
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "title": "가계부Pro iOS v1.7.9 출시",
+      "identifier": "news-ios-1.7.9",
+      "caption": "오프라인 즉시 실행 및 전 은행·체크카드·커스텀 자산 자동 기록 지원",
+      "date": "2026-12-25T14:00:00+09:00",
+      "tintColor": "#007AFF",
+      "appID": "com.myledger.pro",
+      "notify": false
+    }
+  ]
+}
