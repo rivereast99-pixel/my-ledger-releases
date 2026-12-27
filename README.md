@@ -1,16 +1,25 @@
 # 가계부Pro (My Ledger Pro) 공식 배포 저장소
 
-이 저장소는 **가계부Pro** 설치 파일(`.exe` · `.ipa` · `.apk`) 전용 배포 페이지입니다.
+이 저장소는 **가계부Pro** 설치 파일(`.exe` · `.ipa` · `.apk`) 전용 공식 배포 페이지입니다.
 
 ## 최신 버전 다운로드
-[최신 릴리스 페이지 열기](https://github.com/rivereast99-pixel/my-ledger-releases/releases/latest)
+[최신 릴리스 페이지 열기 (v1.8.2)](https://github.com/rivereast99-pixel/my-ledger-releases/releases/latest)
 
-| 플랫폼 | 최신 버전 | 설치 파일 |
-| --- | --- | --- |
-| Windows PC | `v1.7.5` | `MyLedgerPro-Setup-1.7.4.exe` |
-| iPhone (iOS) | `v1.7.7` | `MyLedgerPro.ipa` |
-| Galaxy (Android) | `v1.5.2` | `MyLedgerPro.apk` |
-| 무결성 체크섬 | - | `SHA256SUMS.txt` |
+| 플랫폼 | 최신 앱 버전 (자동 반영) | 최신 설치 파일 버전 | 설치 파일 |
+| --- | --- | --- | --- |
+| Windows PC | `v1.10.1` | `v1.8.2` | `MyLedgerPro-Setup-1.8.2.exe` |
+| iPhone (iOS) | `v1.10.1` | `v1.7.12` | `MyLedgerPro.ipa` |
+| Galaxy (Android) | `v1.8.1` | `v1.5.9` | `MyLedgerPro.apk` |
+| 무결성 체크섬 | - | - | `SHA256SUMS.txt` |
 
-- 각 플랫폼(PC · iOS · Android)은 독립적으로 버전을 관리합니다.
-- Windows 앱은 실행 시 새 버전을 자동 감지하고 SHA-256 검증 후 안전하게 재설치합니다.
+## 주요 기능 및 최신 업데이트 (2026-12-27)
+- **초대 코드 최초 1회 인증**: 개발자에게 발급받은 초대 코드를 처음 1회만 입력하면, 이후 자동 업데이트 시 재입력 없이 바로 이용할 수 있습니다.
+- **동기화 끄기 · 연결 끊기 (기기 독립 분리)**: PC나 휴대폰 중 한 기기만 동기화를 끄거나(로컬 단독), 다른 기기의 원본 데이터를 그대로 둔 채 새 독립 장부로 안전하게 분리할 수 있습니다. (빈 가계부로 새로 시작 시 2차 최종 확인 및 사용자 책임 고지 적용)
+- **카카오지도 2D 소비 지도 및 장소 검색**: 현황 탭 전국 소비 지도 미리보기, 도넛 차트·열화상 히트맵·행정구역별(시·도 / 시·군·구 / 읍·면·동) 분석, 카카오 공식 지도 타입(지도/스카이뷰)·확대/축소 컨트롤, 현재 위치 우선 이동 및 초성/1글자 실시간 장소 검색을 지원합니다.
+- **종단간 암호화(E2EE · AES-256-GCM + RSA-OAEP-256)**: 거래 내역·자산·메모·위치 데이터는 사용자 기기에서만 암·복호화되며 개발자와 서버도 열람할 수 없습니다.
+- **자동 업데이트 및 안전 설치**: Windows PC는 실행 시 새 버전을 자동 감지해 SHA-256 무결성 검증 후 재설치하며, 이전 임시 설치 파일 찌꺼기와 구버전 캐시를 자동 정리합니다.
+
+## iOS AltStore / SideStore 공식 소스 주소
+```text
+https://raw.githubusercontent.com/rivereast99-pixel/my-ledger-releases/main/altstore-source.json
+```
