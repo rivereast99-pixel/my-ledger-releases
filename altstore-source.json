@@ -33,6 +33,16 @@
       },
       "versions": [
         {
+          "version": "1.7.11",
+          "buildVersion": "21",
+          "date": "2026-12-27T15:10:00+09:00",
+          "localizedDescription": "아이폰 기본 OS 달력 UI(Apple 공식 SwiftUI 그래픽 DatePicker) 적용, 모바일 내역 기록 한 화면 압축(스크롤 없이 저장), 현황 어디에 썼나 전체 등록 카테고리 표시, 홈 상단 문자 입력 분리, 영수증 모달 정리, 설정 기록 건수 제거 및 초기화 2중 확인·책임 고지 반영",
+          "downloadURL": "https://github.com/rivereast99-pixel/my-ledger-releases/releases/download/v1.7.8/MyLedgerPro.ipa",
+          "size": 1200635,
+          "minOSVersion": "17.0",
+          "sha256": "c31a1abd19ef1e6fb886c15f7b2d67ce587d045f0b474a3ed0e5a96280658410"
+        },
+        {
           "version": "1.7.10",
           "buildVersion": "20",
           "date": "2026-12-25T16:10:00+09:00",
@@ -42,7 +52,12 @@
           "sha256": "3d0b11f96ee7fea02d11e71c669c5e2436311fc3ac03b1789723066bfc50805a",
           "minOSVersion": "17.0"
         }
-      ]
+      ],
+      "version": "1.7.11",
+      "versionDate": "2026-12-27T15:10:00+09:00",
+      "versionDescription": "아이폰 기본 OS 달력 UI(Apple 공식 SwiftUI 그래픽 DatePicker) 적용, 모바일 내역 기록 한 화면 압축(스크롤 없이 저장), 현황 어디에 썼나 전체 등록 카테고리 표시, 홈 상단 문자 입력 분리, 영수증 모달 정리, 설정 기록 건수 제거 및 초기화 2중 확인·책임 고지 반영",
+      "downloadURL": "https://github.com/rivereast99-pixel/my-ledger-releases/releases/download/v1.7.8/MyLedgerPro.ipa",
+      "size": 1200635
     }
   ],
   "news": [
