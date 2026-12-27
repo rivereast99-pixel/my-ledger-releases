@@ -33,6 +33,16 @@
       },
       "versions": [
         {
+          "version": "1.7.12",
+          "buildVersion": "22",
+          "date": "2026-12-27T15:50:00+09:00",
+          "localizedDescription": "종단간 암호화(E2EE · AES-256-GCM + RSA-OAEP-256 수신 암호화), Keychain 복합 암호키 영구 보관, MapLibre GL JS 3D GPS 소비 지도(입체 막대그래프) 및 iOS 위치 권한 지원",
+          "downloadURL": "https://github.com/rivereast99-pixel/my-ledger-releases/releases/download/v1.7.9/MyLedgerPro.ipa",
+          "size": 1200735,
+          "minOSVersion": "17.0",
+          "sha256": "7798139a2f047d1759fcc28876cbb7318c428d6f3ad2848e5f032473c23123e6"
+        },
+        {
           "version": "1.7.11",
           "buildVersion": "21",
           "date": "2026-12-27T15:10:00+09:00",
@@ -53,11 +63,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.7.11",
-      "versionDate": "2026-12-27T15:10:00+09:00",
-      "versionDescription": "아이폰 기본 OS 달력 UI(Apple 공식 SwiftUI 그래픽 DatePicker) 적용, 모바일 내역 기록 한 화면 압축(스크롤 없이 저장), 현황 어디에 썼나 전체 등록 카테고리 표시, 홈 상단 문자 입력 분리, 영수증 모달 정리, 설정 기록 건수 제거 및 초기화 2중 확인·책임 고지 반영",
-      "downloadURL": "https://github.com/rivereast99-pixel/my-ledger-releases/releases/download/v1.7.8/MyLedgerPro.ipa",
-      "size": 1200635
+      "version": "1.7.12",
+      "versionDate": "2026-12-27T15:50:00+09:00",
+      "versionDescription": "종단간 암호화(E2EE · AES-256-GCM + RSA-OAEP-256 수신 암호화), Keychain 복합 암호키 영구 보관, MapLibre GL JS 3D GPS 소비 지도(입체 막대그래프) 및 iOS 위치 권한 지원",
+      "downloadURL": "https://github.com/rivereast99-pixel/my-ledger-releases/releases/download/v1.7.9/MyLedgerPro.ipa",
+      "size": 1200735
     }
   ],
   "news": [
