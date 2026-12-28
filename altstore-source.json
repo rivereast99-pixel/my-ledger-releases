@@ -34,39 +34,39 @@
       },
       "versions": [
         {
+          "version": "1.10.3",
+          "buildVersion": "24",
+          "date": "2026-12-28T14:44:00+09:00",
+          "localizedDescription": "홈 화면 위젯 빈 화면 버그 완전 수정: iLoader·Sideloadly·SideStore 등 모든 설치 도구에서 실제 서명된 App Group(embedded.mobileprovision)을 자동 감지하고 Keychain 공유 백업을 추가해 위젯 내역과 금액이 즉시 표시됩니다.",
+          "downloadURL": "https://github.com/rivereast99-pixel/my-ledger-releases/releases/download/v1.10.3/MyLedgerPro.ipa",
+          "size": 1227542,
+          "minOSVersion": "17.0",
+          "sha256": "364fda232694a4f4bd387f4cb496292b9263f10838513dc04c8f407cc018187d"
+        },
+        {
           "version": "1.10.2",
           "buildVersion": "23",
           "date": "2026-12-28T12:05:00+09:00",
-          "localizedDescription": "시스템 자동 테마(다크->라이트 전환 미반영) 버그 완전 수정, 현황 탭 소비 지도 사용자 현재 위치 우선 표시(대전 고정 제거) 및 인라인 지도 컨트롤 정리, 초대 코드 1회 인증·동기화 연결 끊기·종단간 암호화(E2EE) 포함.",
+          "localizedDescription": "시스템 자동 테마(다크->라이트 전환 미반영) 버그 완전 수정, 현황 탭 소비 지도 사용자 현재 위치 우선 표시(대전 고정 제거) 및 인라인 지도 컨트롤 정리.",
           "downloadURL": "https://github.com/rivereast99-pixel/my-ledger-releases/releases/download/v1.10.2/MyLedgerPro.ipa",
           "size": 1206009,
           "minOSVersion": "17.0",
           "sha256": "4919f310eeba14c1b52bf13d016374ad2ff1838350cade428d8af0bbb8e21077"
-        },
-        {
-          "version": "1.7.12",
-          "buildVersion": "22",
-          "date": "2026-12-27T18:47:00+09:00",
-          "localizedDescription": "종단간 암호화(E2EE · AES-256-GCM + RSA-OAEP-256), Keychain 복합 암호키 영구 보관 및 iOS 위치 권한 지원.",
-          "downloadURL": "https://github.com/rivereast99-pixel/my-ledger-releases/releases/download/v1.10.1/MyLedgerPro.ipa",
-          "size": 1200735,
-          "minOSVersion": "17.0",
-          "sha256": "7798139a2f047d1759fcc28876cbb7318c428d6f3ad2848e5f032473c23123e6"
         }
       ],
-      "version": "1.10.2",
-      "versionDate": "2026-12-28T12:05:00+09:00",
-      "versionDescription": "시스템 자동 테마(다크->라이트) 전환 버그 수정, 현황 소비 지도 현재 위치 우선 표시 및 UI 정리",
-      "downloadURL": "https://github.com/rivereast99-pixel/my-ledger-releases/releases/download/v1.10.2/MyLedgerPro.ipa",
-      "size": 1206009
+      "version": "1.10.3",
+      "versionDate": "2026-12-28T14:44:00+09:00",
+      "versionDescription": "홈 화면 위젯 빈 화면 버그 수정 (iLoader·Sideloadly·SideStore 전체 App Group 자동 감지 및 Keychain 백업)",
+      "downloadURL": "https://github.com/rivereast99-pixel/my-ledger-releases/releases/download/v1.10.3/MyLedgerPro.ipa",
+      "size": 1227542
     }
   ],
   "news": [
     {
-      "title": "가계부Pro 버그 수정 업데이트 (iOS v1.10.2)",
-      "identifier": "news-ios-1.10.2",
-      "caption": "시스템 자동 테마(다크->라이트) 전환 수정, 현황 소비 지도 현재 위치 우선 표시 및 UI 개선",
-      "date": "2026-12-28T12:05:00+09:00",
+      "title": "가계부Pro 위젯 버그 수정 업데이트 (iOS v1.10.3)",
+      "identifier": "news-ios-1.10.3",
+      "caption": "iLoader·Sideloadly·SideStore 등 모든 설치 도구에서 홈 화면 위젯 내역·금액이 즉시 표시되도록 App Group 자동 감지 적용",
+      "date": "2026-12-28T14:44:00+09:00",
       "tintColor": "#007AFF",
       "appID": "com.myledger.pro",
       "notify": false
