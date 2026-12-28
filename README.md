@@ -7,12 +7,13 @@
 
 | 플랫폼 | 최신 버전 | 설치 파일 |
 | --- | --- | --- |
-| Windows PC | `v1.10.2` | `MyLedgerPro-Setup-1.10.2.exe` |
+| Windows PC | `v1.10.3` | `MyLedgerPro-Setup-1.10.3.exe` |
 | iPhone (iOS) | `v1.10.3` | `MyLedgerPro.ipa` |
 | Galaxy (Android) | `v1.8.2` | `MyLedgerPro.apk` |
 | 무결성 체크섬 | - | `SHA256SUMS.txt` |
 
 ## 주요 기능 및 최신 업데이트 (2026-12-28)
+- **PC 자동 업데이트 버전 오감지 버그 수정 (PC v1.10.3)**: iOS·Android 단독 패치로 GitHub 릴리스 태그가 올라갈 때 PC에 불필요한 업데이트 알림이 반복되던 문제를 실제 `.exe` 설치 파일명 버전 기준으로 비교하도록 수정했습니다.
 - **iOS 홈 화면 위젯 빈 화면 버그 수정 (iOS v1.10.3)**: iLoader·Sideloadly·SideStore 등 어떤 설치 도구로 설치해도 실제 서명된 App Group(`embedded.mobileprovision`)을 자동 감지하고 Keychain 공유 백업을 적용해 위젯 내역과 금액이 즉시 표시됩니다.
 - **시스템 자동 테마(라이트/다크) 전 플랫폼 완전 연동**: PC·아이폰·갤럭시 모두 시스템이 다크 모드에서 라이트 모드로 바뀔 때 즉시 자동 전환됩니다.
 - **카카오지도 2D 소비 지도 · 현재 위치 우선 표시**: 현황 탭 미리보기와 전체 소비 지도 모두 사용자 현재 위치(GPS) 우선 표시 및 지출 위치 중심 자동 정렬을 지원합니다.
