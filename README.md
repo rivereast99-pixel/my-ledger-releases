@@ -9,7 +9,7 @@
 | --- | --- | --- |
 | Windows PC | `v1.10.4` | `MyLedgerPro-Setup-1.10.4.exe` |
 | iPhone (iOS) | `v1.10.3` | `MyLedgerPro.ipa` |
-| Galaxy (Android) | `v1.8.2` | `MyLedgerPro.apk` |
+| Galaxy (Android) | `v1.8.3` | `MyLedgerPro.apk` |
 | 무결성 체크섬 | - | `SHA256SUMS.txt` |
 
 ## 주요 기능 및 최신 업데이트 (2026-12-28)
